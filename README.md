@@ -1,6 +1,6 @@
 ## End to End Data/Busines Analytics Project (Power BI)
 
-### TELECOM CHURN ANALYSIS
+### TELECOM CUSTOMER CHURN ANALYSIS
 
 This repository contains materials including:
 
